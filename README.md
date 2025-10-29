@@ -6,7 +6,7 @@ Este script crea la base de datos **`ecommerce_zapatos`**, los usuarios del sist
 
 ## ⚙️ Contenido del script
 
-**Archivo:** `01_DDL_DCL_EcommerceZapatos.sql`
+**Archivo:** `EcommerceZapatos.sql`
 
 Incluye:
 - Creación de la base de datos.
